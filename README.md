@@ -9,6 +9,7 @@ This repository contains Python code for practising NumPy array creation and man
 
 ## Topics Covered
 
+
 ### 1. `np.arange()`
 Creates an array containing evenly spaced values within a given range.
 
